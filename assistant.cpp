@@ -27,7 +27,7 @@ goto _user_answer;
 }
 else if(user_answer == "qbittorrent") {
 std::system("mkdir -p $HOME/assistant/qbittorrent");
-if(std::system("git clone https://github.com/qbittorrent/qBittorrent.git $HOME/assistant/qbittorrent") != 0) {
+if(std::system("git clone --recurse-submodules https://github.com/qbittorrent/qBittorrent.git $HOME/assistant/qbittorrent") != 0) {
 std::cout << "Ошибка установки!\n";
 return 1;
 }
@@ -52,7 +52,7 @@ goto _user_answer;
 }
 else if(user_answer == "fastfetch") {
 std::system("mkdir -p $HOME/assistant/fastfetch");
-if(std::system("git clone https://github.com/fastfetch-cli/fastfetch.git $HOME/assistant/fastfetch") != 0) {
+if(std::system("git clone --recurse-submodules https://github.com/fastfetch-cli/fastfetch.git $HOME/assistant/fastfetch") != 0) {
 std::cout << "Ошибка установки!\n";
 return 1;
 }
@@ -77,7 +77,7 @@ goto _user_answer;
 }
 else if(user_answer == "firefox") {
 std::system("mkdir -p $HOME/assistant/firefox");
-if(std::system("git clone https://github.com/mozilla-firefox/firefox.git $HOME/assistant/firefox") != 0) {
+if(std::system("git clone --recurse-submodules https://github.com/mozilla-firefox/firefox.git $HOME/assistant/firefox") != 0) {
 std::cout << "Ошибка установки!\n";
 return 1;
 }
