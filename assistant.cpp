@@ -309,7 +309,7 @@ if(std::system(std::string("cd " + user_directory + "/fastfetch" + " && cmake --
 std::cout << "Ошибка обновления!\n";
 return 1;
 }
-std::cout << "Обновление qbittorrent прошло успешно!\n";
+std::cout << "Обновление fastfetch прошло успешно!\n";
 }
 }
 else if(user_answer == "firefox") {
