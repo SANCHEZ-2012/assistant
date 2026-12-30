@@ -314,7 +314,7 @@ std::cout << "Обновление fastfetch прошло успешно!\n";
 }
 else if(user_answer == "firefox") {
 if(!is_change_directory) {
-std::system(std::string("cd " + user_directory + "/fastfetch" + " && git pull").c_str());
+std::system(std::string("cd " + user_directory + "/firefox" + " && git pull").c_str());
 if(std::system("cd $HOME/assistant/firefox/src && ./mach bootstrap") != 0) {
 std::cout << "Ошибка обновления!\n";
 return 1;
